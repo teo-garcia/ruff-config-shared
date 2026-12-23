@@ -8,7 +8,7 @@
 [![PyPI](https://img.shields.io/pypi/v/teo-ruff-config-shared?color=blue)](https://pypi.org/project/teo-ruff-config-shared)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
-Part of the [@teo-garcia/templates](https://github.com/teo-garcia/templates) ecosystem
+Part of the [@teo-garcia/stack](https://github.com/teo-garcia/stack) ecosystem
 
 </div>
 
